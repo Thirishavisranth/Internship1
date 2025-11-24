@@ -1,0 +1,103 @@
+<!doctype html>
+<html class="no-js" lang="en-US">
+
+<head>
+  <meta charset="utf-8">
+  <title>My Bar Chart Example</title>
+  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootswatch/4.3.1/flatly/bootstrap.min.css">
+  <link rel="stylesheet" href="css/main.css">
+<style>
+  body { background: #fafafa; }
+  .container { margin: 150px auto; max-width: 960px; }
+  h1 { margin-bottom: 30px; }
+  h2 { margin: 2rem auto; }
+</style>
+</head>
+
+<body>
+  <!--[if IE]>
+    <p class="browserupgrade">
+      You are using an <strong>outdated</strong>
+      browser. Please <a href="https://browsehappy.com/">upgrade your
+      browser</a> to improve your experience and security.
+    </p>
+  <![endif]--><div id="jquery-script-menu">
+<div class="jquery-script-center">
+<ul>
+<li><a href="https://www.jqueryscript.net/chart-graph/plain-bar-column-chart.html">Download This Plugin</a></li>
+<li><a href="https://www.jqueryscript.net/">Back To jQueryScript.Net</a></li>
+</ul>
+<div class="jquery-script-ads"><script type="text/javascript"><!--
+google_ad_client = "ca-pub-2783044520727903";
+/* jQuery_demo */
+google_ad_slot = "2780937993";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="https://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script></div>
+<div class="jquery-script-clear"></div>
+</div>
+</div>
+<div class="container">
+  <h1>My Bar Chart Example</h1>
+  <h2>Basic</h2>
+<div id="my-bar-chart"></div>
+<h2>Stacked</h2>
+<div id="my-bar-chart2"></div>
+</div>
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+  <script src="js/bar-chart.js?v2"></script>
+  <script>
+    myData = {
+      'jQuery': 98,
+      'Script': 78,
+      'Net': 33,
+      'JavaScript': 87,
+      'CSS': 76,
+    }
+    drawBarChart(myData, {
+      height:'380px',
+        barColor: '#333',
+        showTicks:true
+    }, $("#my-bar-chart"));
+
+drawBarChart({
+  "Northwest": { "Qtr 1": 3767341, "Qtr 2": 3298694, "Qtr 3": 2448772, "Qtr 4": 1814281 },
+  "Northeast": { "Qtr 1": 2857163, "Qtr 2": 3607148, "Qtr 3": 1857156, "Qtr 4": 1983931 },
+  "Central": { "Qtr 1": 3677108, "Qtr 2": 3205014, "Qtr 3": 2390120, "Qtr 4": 1762757 },
+  "Southwest": { "Qtr 1": 2851432, "Qtr 2": 3571335, "Qtr 3": 1932932, "Qtr 4": 1653192 }
+}, {
+  title: "Stacked Bar Chart",
+  width: "550px",
+  height: "400px",
+  yAxisName: "Dollars (CAD)",
+  xAxisName: "Division",
+  showTicks: true,
+  barSpacing: "10px",
+  barColor: [ "#ace", "#eac", "#cea", "#cae" ],
+  legendPosition: { bottom: "50px", right: "-60px" }
+}, $("#my-bar-chart2"));
+
+  </script>
+</body>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-36251023-1']);
+  _gaq.push(['_setDomainName', 'jqueryscript.net']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+</html>

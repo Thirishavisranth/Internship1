@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User / Manager Registration</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script type="module" src="../../js/script.js"></script>  
+</head>
+<body data-form="userRegistration" class="text-slate-900 font-sans relative min-h-screen">
+  <div class="relative z-10">
+    <div class="text-center min-h-[180px] sm:p-6 p-4">
+      <h1 class="sm:text-3xl text-2xl font-bold text-blue-800 mt-1">
+        <span id="formHeading">User Registration</span>
+      </h1>
+      <p class="text-blue-800 mt-2">
+        <span id="toggleLink" class="inline-block underline cursor-pointer hover:text-blue-1000 transition-all">
+          Switch to Manager Registration
+        </span>
+      </p>
+    </div>
+    <div class="relative z-10 max-w-4xl mx-auto align-items:center">
+      <form id="registrationForm"
+        class="border-2 border-black shadow-lg [backdrop-filter:blur(5px)] sm:p-8 p-4 rounded-md grid md:grid-cols-2 gap-6">
+      </form>     
+      <a href="../../html/pages/login.html">
+                <p class="text-blue-800 mt-2 text-center">
+                    <span id="toggleLink"
+                        class="inline-block underline cursor-pointer hover:text-blue-1000 transition-all">
+                        Already have an account? Login here
+                    </span>
+                </p>
+      </a>
+      <div class="mt-8 rounded-md">
+        <button id="submitBtn"
+          class="w-full py-2.5 px-5 text-sm font-medium tracking-wider rounded-sm cursor-pointer text-black bg-blue-600 hover:bg-blue-700 hover:text-white focus:outline-0">
+          Register
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

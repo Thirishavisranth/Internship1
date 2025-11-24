@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login</title>  
+    <script src="https://cdn.tailwindcss.com"></script>      
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>       
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">       
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>       
+    <script src="https://cdn.tailwindcss.com"></script>       
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">       
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>       
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">       
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>       
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/multi-select/0.9.12/css/multi-select.min.css">     
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/multi-select/0.9.12/js/jquery.multi-select.min.js"></script>
+    <script type="module" src="../../js/script.js"></script>
+</head>
+<body data-form="login" class="text-slate-900 font-sans relative min-h-screen overflow-hidden">
+    <div class="text-center min-h-[120px] sm:p-6 p-4 bg-blue-600">
+      <h1 class="sm:text-3xl text-5xl text-white mt-1">
+        <span id="formHeading">Log In to Your Account</span>
+      </h1>
+    </div>
+    <div class="relative z-10 flex flex-col items-center justify-center min-h-screen mt-[-20px]">
+        <div class="relative z-10 w-full max-w-md mt-[-60px] px-6">
+            <form id="registrationForm"
+                class="border-2 border-black shadow-lg [backdrop-filter:blur(2px)] p-8 rounded-lg flex flex-col gap-6">
+            </form>
+            <a href="../../html/pages/userRegistration.html">
+                <p class="text-black mt-2 text-center">
+                    <span id="toggleLink"
+                        class="inline-block underline cursor-pointer hover:text-blue-600 transition-all">
+                        Don’t have an account? Register here
+                    </span>
+                </p>
+            </a>
+            <div class="mt-8 rounded-md">
+                <button id="loginsubmitBtn"
+                    class="w-full py-2.5 px-5 text-sm font-medium tracking-wider rounded-sm cursor-pointer text-black bg-blue-600 hover:bg-blue-700 hover:text-white focus:outline-0">
+                    Login
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
